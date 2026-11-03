@@ -1,0 +1,48 @@
+body {
+  
+  background-color: black;
+  color: Green;
+  font-family: OCR A Std;
+  
+}
+center:hover {
+	color: #2cfc03
+}
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 20%;
+}
+div.gallery {
+  margin: 5px;
+  border: 2px dotted #009710;
+  float: left;
+  width: 180px;
+}
+
+div.gallery:hover {
+  border: 2px dotted #80ff00;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: left;
+}
+img:hover {
+	border: 3px dotted #80ff00;
+}
+img {
+	border: 3px dotted #009710;
+}
+.desc:hover {
+	color: #80ff00;
+}
+marquee:hover {
+	color: #2cfc03
+}
