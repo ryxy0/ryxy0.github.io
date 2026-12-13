@@ -1,3 +1,8 @@
+@font-face {
+  font-family: Ryxology; 
+  src: url(assets/Ryxology.woff); 
+}
+
 body {
   
   background-color: black;
@@ -5,6 +10,13 @@ body {
   font-family: OCR A Std;
   
 }
+
+h1 {
+	font-family: Ryxology;
+	text-align: center;
+	font-size: 50px;
+}
+
 center:hover {
 	color: #2cfc03
 }
