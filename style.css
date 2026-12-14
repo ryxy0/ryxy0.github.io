@@ -4,57 +4,57 @@
 }
 
 body {
-  
   background-color: black;
-  color: Green;
-  font-family: OCR A Std;
+  color: white;
+  font-family: arial;
   
 }
 
 h1 {
 	font-family: Ryxology;
 	text-align: center;
-	font-size: 50px;
+	font-size: 70px;
 }
 
-center:hover {
-	color: #2cfc03
-}
-.center {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  width: 20%;
-}
-div.gallery {
-  margin: 5px;
-  border: 2px dotted #009710;
-  float: left;
-  width: 180px;
+.logo {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
 }
 
-div.gallery:hover {
-  border: 2px dotted #80ff00;
+footer {
+    position: relative;
+    isolation: isolate;
+    padding: 10px 50px;
 }
 
-div.gallery img {
-  width: 100%;
-  height: auto;
+footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(assets/footer.png);
+    background-position: center;
+    background-size: cover;
+    opacity: 0.5;
+    z-index: -1;
 }
 
-div.desc {
-  padding: 15px;
-  text-align: left;
+footer a {
+    color: white;
+    display: inline-block;
 }
-img:hover {
-	border: 3px dotted #80ff00;
+
+footer a:hover {
+    background-color: white;
+    color: black;
 }
-img {
-	border: 3px dotted #009710;
+
+a {
+	color: white;
 }
-.desc:hover {
-	color: #80ff00;
+
+a:hover {
+	background-color: white;
+	color: black;
 }
-marquee:hover {
-	color: #2cfc03
-}
+
