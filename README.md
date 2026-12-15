@@ -1,4 +1,4 @@
-# RYXY
+# Read Me
 
 <div align="center">
 	<img  src="assets/Ryxy-Logo_Dark-Mode.png"  alt="Logo"  width="120"> <br>
@@ -10,13 +10,14 @@ A repository/website which hosts my portfolio and any other projects that I like
 
 Currently bare-bones, but I will gradually improve it to a point that can be used to present my work. 
 
-I wanted use GitHub pages so that my code can be easily accessible by anyone, and can be a part of my portfolio (and because it's free to host websites on).
+I wanted to use GitHub pages so that my code can be easily accessible by anyone, and can be a part of my portfolio (and because it's free to host websites on).
 
 # To Do:
 
 - [ ] Add new class template for projects to be contained in
 - [ ] Add Javascript for said class (Dropdown menu, possibly custom animation)
 - [ ] Add "First time" animation when entering portfolio page
+- [ ] Add font for general text + decide appropriate font
 - [ ] Learn Javascript (lol)
 
 
