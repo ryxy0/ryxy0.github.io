@@ -6,7 +6,7 @@
 	<p>A personal website to present my portfolio & more</p>
 </div>
 <br>
-A repository/website which hosts my portfolio and any other projects that I like to show .
+A repository/website which hosts my portfolio and any other projects that I like to show.
 
 Currently bare-bones, but I will gradually improve it to a point that can be used to present my work. 
 
