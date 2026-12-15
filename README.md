@@ -1,4 +1,4 @@
-# Readme
+# RYXY
 
 <div align="center">
 	<img  src="assets/Ryxy-Logo_Dark-Mode.png"  alt="Logo"  width="120"> <br>
