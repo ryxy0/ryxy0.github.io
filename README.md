@@ -12,7 +12,7 @@ Currently bare-bones, but I will gradually improve it to a point that can be use
 
 I wanted to use GitHub pages so that my code can be easily accessible by anyone, and can be a part of my portfolio (and because it's free to host websites on).
 
-# To Do:
+# To Do
 
 - [ ] Add new class template for projects to be contained in
 - [ ] Add Javascript for said class (Dropdown menu, possibly custom animation)
@@ -21,7 +21,7 @@ I wanted to use GitHub pages so that my code can be easily accessible by anyone,
 - [ ] Learn Javascript (lol)
 
 
-# AI Notice: 
+# AI Notice
 A small amount AI was used to help me build parts of this website that I didn't have the knowledge of. 
 The AI chatbot would explain to me the concept of certain tags or features, and I would experiment and apply that to my code. I never used it to generate code, only a way of quickly providing knowledge. It never replaced my job of making code. 
 
